@@ -1,6 +1,3 @@
-# Documentación del Proyecto Carpooling
-
-## Descripción Concisa del Desafío
 
 Una compañía ha optado por instaurar un sistema para contribuir a resolver la problemática de la disponibilidad de espacios de estacionamiento en su sede principal. Con este propósito, ha iniciado un proyecto que consiste en una aplicación móvil destinada a fomentar el Carpooling entre sus empleados y reducir la cantidad de vehículos en el recinto.
 
