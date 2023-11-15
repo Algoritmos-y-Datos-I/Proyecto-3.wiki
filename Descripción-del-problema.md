@@ -8,8 +8,11 @@ Esta aplicación posibilitará que los empleados que poseen un vehículo para tr
 Como parte del proyecto, la empresa ha solicitado la implementación de un prototipo que simule el funcionamiento de la aplicación. El objetivo es validar con los empleados aspectos de usabilidad de la versión final del producto.
 
 Este prototipo estará conformado por los siguientes elementos:
+
 ➔ EmployeeApp: Aplicación móvil para uso de los empleados sin vehículo.
+
 ➔ DriverApp: Aplicación móvil utilizada por los empleados que disponen de vehículos.
+
 ➔ CarpoolingServer: Encargado de gestionar toda la lógica del sistema.
 
 La comunicación entre los elementos anteriores deberá realizarse mediante archivos JSON, y toda la información que se almacene deberá emplear archivos XML.
