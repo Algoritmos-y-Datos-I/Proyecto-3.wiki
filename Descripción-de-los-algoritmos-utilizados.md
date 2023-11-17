@@ -26,7 +26,7 @@ Además del algoritmo de Dijkstra, el código también implementa la generación
 #### Funcionamiento de la Generación Aleatoria:
 
 1. **Aristas Aleatorias:**
-   - Se generan aristas entre los nodos (empleados) de manera aleatoria.
+   - Se generan aristas entre los nodos (ubicaciones) de manera aleatoria.
    - Cada nodo tiene al menos una arista saliente, asegurando conectividad.
 
 2. **Pesos Aleatorios:**
