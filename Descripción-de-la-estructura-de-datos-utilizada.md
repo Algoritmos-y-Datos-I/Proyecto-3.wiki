@@ -1,6 +1,6 @@
 ## Estructuras de Datos Desarrolladas
 
-El sistema implementado utiliza un grafo para modelar la red de conexiones entre los nodos, donde cada nodo representa a un empleado. En particular, se emplea un grafo ponderado y no dirigido.
+El sistema implementado utiliza un grafo para modelar la red de conexiones entre los nodos, donde cada nodo representa una ubicación. En particular, se emplea un grafo ponderado y no dirigido.
 
 ### Clases y Objetos Utilizados
 
